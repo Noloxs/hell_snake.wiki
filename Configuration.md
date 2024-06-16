@@ -29,10 +29,10 @@ Change the selected executor to one of the supported emulators:
 
 | Executor            | Windows | Linux | Mac OS | Notes                        |
 |---------------------|:---------:|:-------:|:--------:|------------------------------|
-| Pynput              | ?       | O    | ?      |                              |
-| pyautogui           | ?       | O   | ?      |                              |
-| Xdotool             | X       | O    | X      |                              |
-| Arduino passthrough | O      | O    | ?      | Requires additional hardware |
+| [pynput](https://github.com/Noloxs/hell_snake/wiki/Executors#pynpyt)              | ?       | O    | ?      |                              |
+| [pyautogui](https://github.com/Noloxs/hell_snake/wiki/Executors#pyautogui)           | ?       | O   | ?      |                              |
+| [xdotool](https://github.com/Noloxs/hell_snake/wiki/Executors#xdotool)             | X       | O    | X      |                              |
+| [Arduino passthrough](https://github.com/Noloxs/hell_snake/wiki/Executors#arduino-passthrough) | O      | O    | ?      | Requires additional hardware |
 
 - O Confirmed to work
 - X Not supported

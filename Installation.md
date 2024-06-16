@@ -1,3 +1,4 @@
+# Run from source
 To get started with Hell Snake, follow these steps:
 
 1. Clone the repository to your local machine:

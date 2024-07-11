@@ -20,7 +20,7 @@ Similar to the [Arduino passthrough](https://github.com/Noloxs/hell_snake/wiki/E
 
 ## Hardware setup
 
-**NB: Currently only the Pico has been tested and confirmed to work. But in theory any board that can run CircuitPython and emulate a keyboard should work.** 
+**NB: In theory any board that can run CircuitPython and emulate a keyboard should work for this executor.** 
 
 **_1. Flash the Pico with CircuitPython_**
 

@@ -32,7 +32,11 @@ Change the selected executor to one of the supported emulators:
 | [pynput](https://github.com/Noloxs/hell_snake/wiki/Executors#pynpyt)              | ?       | O    | ?      |                              |
 | [pyautogui](https://github.com/Noloxs/hell_snake/wiki/Executors#pyautogui)           | ?       | O   | ?      |                              |
 | [xdotool](https://github.com/Noloxs/hell_snake/wiki/Executors#xdotool)             | X       | O    | X      |                              |
-| [Arduino passthrough](https://github.com/Noloxs/hell_snake/wiki/Executors#arduino-passthrough) | O      | O    | ?      | Requires additional hardware |
+| [Arduino passthrough](https://github.com/Noloxs/hell_snake/wiki/Executors#arduino-passthrough) | O      | O    | ?      | 
+|
+| [Pico passthrough](|
+| [Arduino passthrough](https://github.com/Noloxs/hell_snake/wiki/Executors#arduino-passthrough) | ?      | O    | ?      | ) | O      | O    | ?      | 
+Requires additional hardware |
 
 - O Confirmed to work
 - X Not supported

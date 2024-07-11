@@ -35,7 +35,6 @@ Change the selected executor to one of the supported emulators:
 | [Arduino passthrough](https://github.com/Noloxs/hell_snake/wiki/Executors#arduino-passthrough) | O      | O    | ?      | 
 |
 | [Pico passthrough](https://github.com/Noloxs/hell_snake/wiki/Executors#pico-passthrough) | ?      | O    | ?      | 
-|
 
 Requires additional hardware |
 
